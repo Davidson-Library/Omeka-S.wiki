@@ -21,3 +21,8 @@ When replacing the files, upload the zip file and unzip it in the directory.
 Once the files have been replaced, try accessing "digitalprojects.davidson.edu/omeka/admin
 If it gives you an error, try changing the read/write permissions on the files (excluding `.htaccess`) to 644 instead of 664. See this [forum post for more details](https://forum.omeka.org/t/update-to-v-3-0-0-500-internal-server-error/11925/2).
 
+### Module Updating
+
+Check the version in the Omeka S admin/Modules section
+![module version](./help_files/Module_Version_Check.png)
+
