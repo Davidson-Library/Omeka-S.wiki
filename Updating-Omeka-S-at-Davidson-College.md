@@ -24,5 +24,5 @@ If it gives you an error, try changing the read/write permissions on the files (
 ### Module Updating
 
 Check the version in the Omeka S admin/Modules section
-![module version](./help_files/Module_Version_Check.png)
+![module version](Omeka-S/help_files/Module_Version_Check.png)
 
